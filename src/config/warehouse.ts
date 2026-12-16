@@ -1,0 +1,3 @@
+import { WAREHOUSE_LOCATION } from './env';
+
+export const WAREHOUSE_CONFIG = WAREHOUSE_LOCATION;

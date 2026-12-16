@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "282061161090",
+    "firebase_url": "https://projectabc-a7459-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "projectabc-a7459",
+    "storage_bucket": "projectabc-a7459.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282061161090:android:fb1fa76d6b0bf4536faa9b",
+        "android_client_info": {
+          "package_name": "com.lehuuluan.smarterp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6P88oD8FEdS_BedICCS0eeNpOdAz4Ka4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
