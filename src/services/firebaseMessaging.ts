@@ -14,6 +14,7 @@ import {
 import { getNotificationByMessageId, saveNotification } from '../database/sqlite';
 import {
   addNotification,
+  loadNotifications,
   requestNotificationsNavigation,
   setFcmToken,
 } from '../store/notificationSlice';
@@ -76,6 +77,7 @@ const persistAndDispatch = async (
 ): Promise<void> => {
   const messageId = message.messageId?.trim();
   if (messageId && await getNotificationByMessageId(messageId)) {
+    await dispatch(loadNotifications());
     if (navigateToNotifications) {
       dispatch(requestNotificationsNavigation());
     }
